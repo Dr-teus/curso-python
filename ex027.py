@@ -1,0 +1,5 @@
+n = input('Digite seu nome completo: ').strip().lower().split()
+k = ' '.join(n)
+print(f'É um prazer te conhecer, {k.title()}!')
+print(f'Seu primeiro nome é {n[0].capitalize()}.')
+print(f'Seu ultimo nome é {k[k.rfind(" ") + 1:].capitalize()}')

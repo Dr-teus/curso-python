@@ -1,0 +1,7 @@
+n = input('Digite seu nome completo: ').strip().split()
+k = ' '.join(n)
+print(f'Prazer em te conhecer, {k.title()}.!')
+print(f'Seu nome maiúsculo é: {k.upper()}.')
+print(f'Seu nome minúsculo é: {k.lower()}.')
+print(f'Seu nome em tem {len(k.replace(" ", ""))} letras.')
+print(f'Seu primeiro nome {n[0].capitalize()} tem {len(n[0])} letras.')
